@@ -1,9 +1,11 @@
+
 # BLARE Alarm Clock
 
 This is my custom alarm clock built using a Seeed XIAO ESP32C3 as the brain, with a customizable menu system, real-time clock over wifi, and public domain alarm melodies (Fur Elise, Mountain King, Reveille) played using a passive buzzer.
 
-![BLARE (actual build)](images/blare_build.jpeg)
-![BLARE (render)](images/blare_render.png)
+<p align="center">
+  <img src="images/blare_poster.png" alt="BLARE Project Poster" width="650">
+</p>
 
 ## Features
 
@@ -14,9 +16,14 @@ This is my custom alarm clock built using a Seeed XIAO ESP32C3 as the brain, wit
 * Button-controlled UI
 *  2.25in TFT Screen
 
+<p align="center">
+  <img src="images/blare_build.jpeg" alt="BLARE (actual build)" width="48%">
+  <img src="images/blare_render.png" alt="BLARE (render)" width="48%">
+</p>
+
 ## UI
 
-The UI is designed using simple menus so it's easier to navigate using only four buttons (enter, back, up, down). 
+The UI is designed using simple menus so it's easier to navigate using only four buttons (enter, back, up, down).
 
 ![Home Screen UI](images/menu.png)
 
