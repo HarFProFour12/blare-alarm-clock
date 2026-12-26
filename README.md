@@ -14,12 +14,18 @@ This is my custom alarm clock built using a Seeed XIAO ESP32C3 as the brain, wit
 * Changeable alarm sounds
 * Adjustable font color
 * Button-controlled UI
-*  2.25in TFT Screen
+* 2.25in TFT Screen
+
+## Gallery
 
 <p align="center">
   <img src="images/blare_build.jpeg" alt="BLARE (actual build)" width="48%">
   <img src="images/blare_render.png" alt="BLARE (render)" width="48%">
 </p>
+
+## How It Works
+
+The clock is controlled by a Seeed XIAO ESP32C3. On startup, it connects to the wifi and get the current time through NTP, since I couldn't use an RTC module (all available GPIO pins were already being used). The current time is displayed on the Home screen, and the user can set the alarm time through the Settings menu. When the current time is the same as the alarm time, the selected melody is played using the piezo buzzer.
 
 ## UI
 
@@ -38,10 +44,6 @@ The Settings menu currently has:
 * Font Color
 
 ![Settings Page UI](images/settings.png)
-
-## How It Works
-
-The clock is controlled by a Seeed XIAO ESP32C3. On startup, it connects to the wifi and get the current time through NTP, since I couldn't use an RTC module (all available GPIO pins were already being used). The current time is displayed on the Home screen, and the user can set the alarm time through the Settings menu. When the current time is the same as the alarm time, the selected melody is played using the piezo buzzer.
 
 ## Hardware
 
@@ -67,6 +69,12 @@ All 11 available GPIOs are used, leaving no free pins for other components such 
 The PCB was designed in KiCad, with the four pushbuttons placed alongside the screen for easy access.
 
 ![Schematic](images/pcb.png)
+
+## Design
+
+The UI layout was designed using **lopaka.app**, an online graphic design tool for microcontroller screens, before being integrated into the Arduino sketch.
+
+![Lopaka UI Design](images/lopaka.png)
 
 ## Project Structure
 
@@ -97,12 +105,6 @@ I have left to do:
 
 * Hardware testing on the assembled PCB
 
-## Design
-
-The UI layout was designed using **lopaka.app**, an online graphic design tool for microcontroller screens, before being integrated into the Arduino sketch.
-
-![Lopaka UI Design](images/lopaka.png)
-
 ## Built With
 
 * Arduino (C++)
@@ -121,8 +123,11 @@ I used AI, mainly for:
 The actual project design, schematic, PCB layout, UI design, and final assembly were done by me.
 
 ---
+
 ### Created for Hack Club’s Stardance.
+
 This project was created as part of Hack Club Stardance, a Hack Club event encouraging young people to build and ship their own projects.
 
 ---
+
 **Made by Harry Fanouriakis**
