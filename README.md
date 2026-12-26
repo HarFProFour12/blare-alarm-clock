@@ -2,6 +2,7 @@
 
 This is my custom alarm clock built using a Seeed XIAO ESP32C3 as the brain, with a customizable menu system, real-time clock over wifi, and public domain alarm melodies (Fur Elise, Mountain King, Reveille) played using a passive buzzer.
 
+![BLARE (actual build)](images/blare_build.png)
 ![BLARE (render)](images/blare_render.png)
 
 ## Features
